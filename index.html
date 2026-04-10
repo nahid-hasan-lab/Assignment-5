@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="bg-base-100 shadow-sm">
+        <nav class=" max-w-screen-2xl mx-auto">
+            <div class="navbar ">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="-1"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            <li><a>Item 1</a></li>
+                            <li>
+                                <a>Parent</a>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </li>
+                            <li><a>Item 3</a></li>
+                        </ul>
+                    </div>
+                    <a class="btn btn-primary text-xl">Blog</a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                    <div class=" flex gap-2">
+                        <div class=" w-5 h-5"><img src="./assets/logo.png" alt=""></div>
+                        <p>Donate Bangladesh</p>
+                    </div>
+                </div>
+                <div class="navbar-end flex gap-2">
+                    <div><img src="./assets/coin.png" alt=""></div>
+                    <p id="navbar-money">1000 </p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class=" ">
+        <section class="max-w-screen-2xl mx-auto mt-10 flex justify-center">
+            <div>
+                <button onclick="buttonEvent('donation-btn')" id="donation-btn" class=" btn btn-primary">Donation</button>
+                <button onclick="buttonEvent('history-btn')" id="history-btn" class=" btn ">History</button>
+            </div>
+        </section>
+
+        <section id="donait-section" class=" max-w-4xl mx-auto">
+            <div class=" flex gap-12  items-center">
+                <img class=" " src="./assets/noakhali.png" alt="">
+                <div class=" space-y-4">
+                    <div class=" flex bg-base-200 w-fit px-4 py-1 rounded-sm">
+                        <img src="./assets/coin.png" alt="">
+                        <p class="card-money">00</p>
+                    </div>
+                    <h3 class=" font-bold text-xl">Donate for Flood at Noakhali, Bangladesh</h3>
+                    <p class=" "> The recent floods in Noakhali have caused significant damage to homes infrastructure.
+                        Your
+                        donation
+                        will
+                        help provide essential supplies and to those affected by this disaster. Every contribution, big
+                        or
+                        small, makes difference. Please join us in supporting the relief efforts and making a positive
+                        impact on
+                        the lives of those in need.</p>
+                    <input type="number" placeholder="Type here" class="input card-input" />
+                    <button class=" btn btn-accent card-btn">Donate</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="history-section" class=" max-w-4xl mx-auto hidden">
+            
+        </section>
+
+        <section id="modal-section">
+            <!-- Open the modal using ID.showModal() method -->
+            <!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+            <dialog id="cungress_modal" class="modal modal-bottom sm:modal-middle">
+                <div class="modal-box">
+                    <h3 class="text-lg font-bold">Hello!</h3>
+                    <p class="py-4">Press ESC key or click the button below to close</p>
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <!-- if there is a button in form, it will close the modal -->
+                            <button class="btn">Close</button>
+                        </form>
+                    </div>
+                </div>
+            </dialog>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
